@@ -1,6 +1,6 @@
 # Lysilogy
 
-Lysilogy makes research literatures more navigable. Given a collection of PDFs and ePUBs, it builds citation graphs, reading lists, summaries, glossaries, and extracts key artifacts.
+Lysilogy makes research literatures visually navigable: from a PDFs and ePUBs, build citation graphs, reading lists, summaries, glossaries, and extract key artifacts.
 
 ## Requirements
 
